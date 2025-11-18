@@ -1,0 +1,209 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+
+    background: #fff;
+}
+
+.root {
+    width: clamp(325px, 90vw, 1440px);
+    margin: 0 auto;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+.quote1img {
+    width: 100%;
+    background: black;
+    padding: 30px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.quote1img img {
+    width: clamp(325px, 90vw, 1440px);
+    height: auto;
+    border-radius: 12px;
+}
+
+.startBtn {
+    margin-top: 20px;
+    background: #fff;
+    border: 2px solid grey;
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-size: clamp(18px, 2vw, 28px);
+    color: grey;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.startBtn:hover {
+    background: grey;
+    color: #fff;
+}
+
+/* QUOTE KARTLARI */
+.container {
+    display: flex;
+    gap: 20px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.container .quoteImg {
+    width: clamp(100px, 25%, 180px);
+    height: auto;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.container h3 {
+    font-size: clamp(18px, 2vw, 26px);
+}
+
+.container p {
+    font-size: clamp(14px, 1.5vw, 18px);
+    color: #333;
+    line-height: 1.55;
+}
+
+
+.likeBtn {
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.likeCount {
+    font-size: 13px;
+}
+
+.likeDate {
+    font-size: 12px;
+    color: red;
+}
+
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: clamp(30px, 5vw, 80px);
+    padding-top: 40px;
+    border-top: 1px solid grey;
+}
+
+.social a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: black;
+    font-size: clamp(10px, 2vw, 12px);
+}
+
+.social img {
+    width: clamp(24px, 3vw, 40px);
+}
+
+
+.finishSocial {
+    text-align: center;
+    color: grey;
+    font-size: clamp(10px, 2vw, 16px);
+    padding: 40px 0;
+}
+
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .container .quoteImg {
+        width: clamp(140px, 60%, 220px);
+        margin-bottom: 15px;
+    }
+}
+ 
+
+ /* HERO BÖLGESİ */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh; 
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+}
+
+
+.bgImg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(60%); 
+}
+
+
+.hero h1 {
+    position: relative;
+    color: #fff;
+    text-align: center;
+    font-size: clamp(28px, 6vw, 64px); 
+    margin-bottom: clamp(15px, 2vw, 30px);
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+
+.hero p {
+    position: relative;
+    color: #fff;
+    text-align: center;
+    font-size: clamp(16px, 2.5vw, 28px);
+    margin-bottom: clamp(20px, 2vw, 40px);
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+    max-width: 90%;
+}
+
+
+.hero a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-weight: bold;
+    padding: clamp(10px, 1.5vw, 20px) clamp(20px, 5vw, 40px);
+    font-size: clamp(16px, 2vw, 28px);
+    border-radius: 50px;
+    background: rgba(255,255,255,0.9);
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero a:hover {
+    background: #333;
+    color: white;
+}
